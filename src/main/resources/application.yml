@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: url-shortener-service
+
+cassandra:
+  contact-points: localhost:9042,localhost:9043,localhost:9044
+  keyspace: url_shortener
+  local-datacenter: datacenter1
+  schema-action: CREATE_IF_NOT_EXISTS
+
+logging:
+  level:
+    com.cassandra: DEBUG
+    org.springframework.data.cassandra: DEBUG 
